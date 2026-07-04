@@ -1,0 +1,57 @@
+weapon-version: 1
+id: "god_bow"
+material: "BOW"
+custom-model-data: 11003
+display-name: "<gradient:#FFE259:#FFA751><bold>⚡ GOD BOW ⚡</bold></gradient>"
+lore:
+  - "<gray>Rarity: <gradient:#FFE259:#FFA751><bold>GODLIKE</bold></gradient></gray>"
+  - ""
+  - "<gold>Efek Pasif Tangan Utama:</gold>"
+  - "<gray>» Memberikan tambahan darah maksimum (+20 HP / 10 Jantung)</gray>"
+  - ""
+  - "<yellow>Klik Kanan (Draw):</yellow> <white>Memancarkan aliran listrik petir di sekitar tubuh</white>"
+  - "<yellow>Bow Shoot (Release):</yellow> <white>Ledakan petir visual & kilatan cahaya</white>"
+  - "<yellow>Projectile Hit (Impact):</yellow> <yellow>Sambaran petir beruntun berdamage masif</yellow>"
+  - "<gray>  (Merambat & menyetrum musuh di sekitarnya)</gray>"
+attributes:
+  generic.max_health: 20.0
+  attack_damage: 15.0
+abilities:
+  charge_effect:
+    trigger: "RIGHT_CLICK"
+    type: "LIGHTNING"
+    cooldown: 0
+    chance: 100
+    damage: 0
+    range: 0
+    particle: "ELECTRIC_SPARK"
+    sound: "ENTITY_LIGHTNING_BOLT_THUNDER"
+  release_flash:
+    trigger: "BOW_SHOOT"
+    type: "LIGHTNING"
+    cooldown: 0
+    chance: 100
+    damage: 0
+    range: 2
+    particle: "FLASH"
+    sound: "ENTITY_LIGHTNING_BOLT_THUNDER"
+  chain_lightning:
+    trigger: "PROJECTILE_HIT"
+    type: "LIGHTNING"
+    cooldown: 0
+    chance: 100
+    radius: 8.5
+    damage: 50.0
+    range: 50.0
+    particle: "ELECTRIC_SPARK"
+    sound: "ENTITY_LIGHTNING_BOLT_IMPACT"
+  kill_blast:
+    trigger: "KILL"
+    type: "LIGHTNING"
+    cooldown: 0
+    chance: 100
+    radius: 4.0
+    damage: 0
+    range: 10.0
+    particle: "SMOKE"
+    sound: "ENTITY_LIGHTNING_BOLT_THUNDER"

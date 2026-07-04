@@ -1,0 +1,6 @@
+# StormWeapons Configuration File
+config-version: 1
+
+messages:
+  no-permission: "<red>✖ You do not have permission to use this weapon.</red>"
+  cooldown: "<red>✖ %ability% is on cooldown! (%cooldown%s)</red>"

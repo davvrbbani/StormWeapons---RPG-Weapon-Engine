@@ -1,0 +1,13 @@
+/target/
+/.idea/
+/*.iml
+.DS_Store
+.gradle/
+build/
+/out/
+*.class
+
+# Exclude custom weapons from git except examples
+src/main/resources/weapons/*
+!src/main/resources/weapons/ex_sword.yml
+!src/main/resources/weapons/ex_bow.yml

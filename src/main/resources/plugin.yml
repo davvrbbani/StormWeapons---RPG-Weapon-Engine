@@ -1,0 +1,15 @@
+name: StormWeapons
+version: '${version}'
+main: com.davvrbbani.stormweapons.StormWeapons
+api-version: '1.21'
+author: davvrbbani
+description: High-performance RPG Custom Weapons Framework
+commands:
+  stormweapons:
+    description: StormWeapons main command.
+    aliases: [sw]
+    permission: stormweapons.admin
+permissions:
+  stormweapons.admin:
+    description: Allows administrative actions.
+    default: op

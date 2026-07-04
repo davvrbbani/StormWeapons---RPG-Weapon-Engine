@@ -1,0 +1,23 @@
+weapon-version: 1
+id: "ex_bow"
+material: "BOW"
+custom-model-data: 11002
+display-name: "<gradient:#4facfe:#00f2fe><bold>Thunderstrike Recurve</bold></gradient>"
+lore:
+  - "<gray>A composite recurve pulsing with electricity.</gray>"
+  - ""
+  - "<yellow>Bow Shoot:</yellow> <blue>Amplified flight dynamics</blue>"
+  - "<yellow>Projectile Hit:</yellow> <yellow>Strikes lightning at impact</yellow> <gray>(5s Cooldown)</gray>"
+attributes:
+  attack_damage: 5.0
+abilities:
+  lightning_hit:
+    trigger: "PROJECTILE_HIT"
+    type: "LIGHTNING"
+    cooldown: 5.0
+    chance: 100
+    radius: 3.5
+    damage: 8.0
+    range: 30.0
+    particle: "ELECTRIC_SPARK"
+    sound: "ENTITY_LIGHTNING_BOLT_THUNDER"

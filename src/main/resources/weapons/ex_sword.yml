@@ -1,0 +1,44 @@
+weapon-version: 1
+id: "ex_sword"
+material: "DIAMOND_SWORD"
+custom-model-data: 11001
+display-name: "<gradient:#ff5f6d:#ffc371><bold>Phoenix Greatsword</bold></gradient>"
+lore:
+  - "<gray>A legendary blade forged in vulcanized flame.</gray>"
+  - ""
+  - "<yellow>Left-Click:</yellow> <orange>Ignites targets on hit</orange> <gray>(2.5s Cooldown)</gray>"
+  - "<yellow>Right-Click:</yellow> <aqua>Freezes target space</aqua> <gray>(5s Cooldown)</gray>"
+  - "<yellow>Drop Key (Q):</yellow> <white>Dash forward</white> <gray>(8s Cooldown)</gray>"
+attributes:
+  attack_damage: 9.0
+  attack_speed: 1.6
+abilities:
+  ignite_slash:
+    trigger: "LEFT_CLICK"
+    type: "FIRE"
+    cooldown: 2.5
+    chance: 100
+    damage: 3.0
+    duration: 4
+    particle: "FLAME"
+    sound: "ITEM_FIRECHARGE_USE"
+  cryo_freeze:
+    trigger: "RIGHT_CLICK"
+    type: "FREEZE"
+    cooldown: 5.0
+    chance: 100
+    radius: 4.0
+    damage: 2.0
+    duration: 3
+    amplifier: 2
+    particle: "SNOWFLAKE"
+    sound: "BLOCK_GLASS_BREAK"
+  wind_dash:
+    trigger: "DROP"
+    type: "DASH"
+    cooldown: 8.0
+    chance: 100
+    multiplier: 1.8
+    vertical-boost: 0.25
+    particle: "CLOUD"
+    sound: "ENTITY_WIND_CHARGE_THROW"
