@@ -1,4 +1,14 @@
 # StormWeapons - RPG Weapon Engine
+*Created by davvrbbani*
+
+---
+
+### ⚠️ Hak Cipta & Perlindungan Karya Digital
+**Seluruh kode sumber dan aset di dalam repositori ini dilindungi di bawah hak cipta digital milik davvrbbani.**
+* **DILARANG** menyalin, memodifikasi sebagian/seluruhnya, menyebarluaskan kembali, atau memperjualbelikan produk ini tanpa izin tertulis dari pemilik hak cipta.
+* Pelanggaran terhadap ketentuan ini akan diproses hukum sesuai dengan ketentuan perlindungan hak cipta digital yang berlaku.
+
+---
 
 StormWeapons adalah framework dan engine senjata RPG berkinerja tinggi yang dibuat khusus untuk server Minecraft Paper/Purpur. Plugin ini memungkinkan Anda membuat senjata kustom dengan kemampuan unik sepenuhnya melalui file konfigurasi YAML, tanpa memerlukan MMOItems atau MythicCrucible.
 
