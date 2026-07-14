@@ -29,7 +29,12 @@ public final class ParticleUtil {
 
         World world = loc.getWorld();
         if (world != null) {
-            world.spawnParticle(particle, loc, count, ox, oy, oz, speed);
+            try {
+                world.spawnParticle(particle, loc, count, ox, oy, oz, speed);
+            } catch (IllegalArgumentException e) {
+                // Silently ignore particles that require extra data parameters (like color or spell data)
+                // to prevent console spam and server lag.
+            }
         }
     }
 }
