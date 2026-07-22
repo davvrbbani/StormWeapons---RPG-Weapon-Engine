@@ -113,3 +113,5 @@ enchantments:
   infinity: 1
 ```
 
+
+<!-- github badge hunt trigger -->
